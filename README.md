@@ -24,6 +24,7 @@
 ![Raspberry Pi](https://img.shields.io/badge/raspberrypi-%23A22846.svg?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
 
-[![Solved.ac Profile](https://mazassumnida.wtf/api/mini/generate_badge?handle=stitch8971)](https://solved.ac/profile/stitch8971)
-
 ---
+
+#### Problem Solving
+[![Solved.ac Profile](https://mazassumnida.wtf/api/mini/generate_badge?handle=stitch8971)](https://solved.ac/profile/stitch8971)
